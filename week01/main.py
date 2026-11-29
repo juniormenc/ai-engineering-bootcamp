@@ -1,6 +1,6 @@
 from week01.metrics import (
     analyze_sprint_velocity,
-    # analyze_team_metrics,
+    analyze_team_metrics,
 )
 
 
