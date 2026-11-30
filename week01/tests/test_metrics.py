@@ -45,4 +45,3 @@ def test_analyze_sprint_velocity(velocities, expected):
 def test_analyze_sprint_velocity_with_empty_list():
     with pytest.raises(ValueError, match="At least one value is required"):
         analyze_sprint_velocity([])
-
